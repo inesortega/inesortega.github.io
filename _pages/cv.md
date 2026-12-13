@@ -47,7 +47,7 @@ redirect_from:
     <div class="cv-date">2026–present</div>
     <div class="cv-content">
       <div class="title">Research Fellow, at Machine Alignment, Transparency & Security (MATS)</div>
-      <div class="org">AI Security research fellowship, advised by Keri Warr (Anthropic). Working on inference verification mechanisms.</div>
+      <div class="org">AI Security research fellowship, advised by Keri Warr (Anthropic) and the SL5 team (extension phase). Working on inference verification mechanisms and security monitoring of AI agents.</div>
     </div>
   </div>
   
@@ -100,6 +100,15 @@ redirect_from:
 
 <section class="cv-section">
   <h2>Honors &amp; Awards</h2>
+
+  <div class="cv-entry">
+    <div class="cv-date">2026</div>
+    <div class="cv-content">
+      <div class="title">Best Paper Award</div>
+      <div class="org">IEEE International Workshop on Information Forensics and Security (WIFS 2026), Sendai, Japan</div>
+      <div class="details">For “A Conformal Layer for Fixed-Seed LLM Inference Verification” (with Mateusz Kowalczyk and Keri Warr).</div>
+    </div>
+  </div>
 
   <div class="cv-entry">
     <div class="cv-date">2026</div>

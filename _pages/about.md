@@ -10,9 +10,18 @@ redirect_from:
   - /about.html
 ---
 
-I am a researcher in AI Security, trustworthy artificial intelligence, and privacy-preserving technologies. I am currently a Research Fellow in the [MATS Program](https://www.matsprogram.org/), working on inference verification mechanisms to detect model weight exfiltration attacks and advanced security monitoring and control of frontier AI systems.
+I am a researcher in AI Security, trustworthy artificial intelligence, and privacy-preserving technologies. I am currently a Research Fellow in the [MATS Program](https://www.matsprogram.org/), working on inference verification mechanisms to detect model weight exfiltration attacks ([blog post](https://weights-exfil.github.io/model-weights-exfiltration/), [interactive demo](https://huggingface.co/spaces/weights-exfil/inference-verifier-demo)) and advanced security monitoring and control of frontier AI systems.
 
 My research combines modern deep learning with principles from statistical modeling to build systems that are secure, interpretable, and verifiable. I have worked on anomaly and cyberattack detection for industrial and critical infrastructures, behavioral analytics (UEBA), privacy attacks and defenses in federated learning, differential privacy, and explainable deep learning.
+
+## Latest News
+
+<ul class="news">
+  <li><span class="news-date">Dec 2026</span><span>🏆 <strong>Best Paper Award</strong> at IEEE WIFS 2026 (Sendai, Japan) for <a href="{{ '/publication/2026-ieee-wifs' | relative_url }}">A Conformal Layer for Fixed-Seed LLM Inference Verification</a>.</span></li>
+  <li><span class="news-date">Dec 2026</span><span>🎤 Contributed oral at the E-Values workshop, NeurIPS 2026 (Paris): <a href="{{ '/publication/2026-neurips-evalues-weight-exfiltration' | relative_url }}">Anytime-Valid Detection of LLM Weight Exfiltration</a> (<a href="https://arxiv.org/abs/2610.11843">arXiv</a> · <a href="https://weights-exfil.github.io/model-weights-exfiltration/">blog post</a> · <a href="https://huggingface.co/spaces/weights-exfil/inference-verifier-demo">demo</a>).</span></li>
+  <li><span class="news-date">Sep 2026</span><span>📦 Presented <a href="{{ '/publication/2026-09-04-seio2026-neuralgam' | relative_url }}">neuralGAM</a> at SEIO 2026 (Santiago de Compostela).</span></li>
+  <li><span class="news-date">May 2026</span><span>🚀 Started as a Research Fellow at <a href="https://www.matsprogram.org/">MATS</a> in Berkeley, working on inference verification to detect model weight exfiltration.</span></li>
+</ul>
 
 ## Background
 
